@@ -1,0 +1,7 @@
+.tarjeta1 {
+    width: 90;
+    height: 180px;
+    background: white;
+    border-radius: 12 px;
+    border: 3px solid black;
+}
